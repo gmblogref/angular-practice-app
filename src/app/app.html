@@ -1,4 +1,6 @@
 <main class="app-shell">
+  <app-page-header></app-page-header>
+
   <section class="practice-hero">
     <h1>Angular Practice App</h1>
 
@@ -20,5 +22,21 @@
       <li>REST APIs</li>
       <li>Routing</li>
     </ul>
+  </section>
+
+  <section class="practice-section">
+    <h2>Current Learning Focus</h2>
+
+    <div class="card-grid">
+      <app-learning-card title="Components" description="Build Angular screens from smaller reusable UI pieces.">
+      </app-learning-card>
+
+      <app-learning-card title="Templates" description="Use HTML templates to control what each component displays.">
+      </app-learning-card>
+
+      <app-learning-card title="Component CSS"
+        description="Style each component with its own CSS file so the layout stays organized.">
+      </app-learning-card>
+    </div>
   </section>
 </main>
