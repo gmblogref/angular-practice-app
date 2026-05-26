@@ -39,3 +39,31 @@
 .practice-card li {
     margin-bottom: 8px;
 }
+
+.app-shell {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.practice-section {
+    margin-top: 2rem;
+}
+
+.practice-section h2 {
+    margin: 0 0 1rem;
+    color: #111827;
+    font-size: 1.75rem;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+@media (max-width: 800px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
